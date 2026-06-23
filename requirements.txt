@@ -1,0 +1,12 @@
+networkx
+matplotlib
+neo4j
+openai
+pandas
+python-dotenv
+numpy
+scikit-learn
+pydantic
+langchain
+langchain-openai
+sentence-transformers

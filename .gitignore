@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+src/__pycache__/
+output/
+*.png
+*.csv
+.ipynb_checkpoints/
